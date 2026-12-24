@@ -2,6 +2,8 @@ version: '2.1'
 
 services:
   react_scaffolding:
+    # A ceiling, not yet measured: a container with none can take the whole machine.
+    mem_limit: 4g
     image: turtlewolfe/react_scaffolding:dev
     build: .
     environment:
